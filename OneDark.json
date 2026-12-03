@@ -98,168 +98,7 @@
     "Alpha Component" : 1,
     "Green Component" : 0.76959484815597534
   },
-  "Keyboard Map" : {
-    "0xf700-0x260000" : {
-      "Text" : "[1;6A",
-      "Action" : 10
-    },
-    "0x37-0x40000" : {
-      "Text" : "0x1f",
-      "Action" : 11
-    },
-    "0x32-0x40000" : {
-      "Text" : "0x00",
-      "Action" : 11
-    },
-    "0xf709-0x20000" : {
-      "Text" : "[17;2~",
-      "Action" : 10
-    },
-    "0xf70c-0x20000" : {
-      "Text" : "[20;2~",
-      "Action" : 10
-    },
-    "0xf729-0x20000" : {
-      "Text" : "[1;2H",
-      "Action" : 10
-    },
-    "0xf72b-0x40000" : {
-      "Text" : "[1;5F",
-      "Action" : 10
-    },
-    "0xf705-0x20000" : {
-      "Text" : "[1;2Q",
-      "Action" : 10
-    },
-    "0xf703-0x260000" : {
-      "Text" : "[1;6C",
-      "Action" : 10
-    },
-    "0xf700-0x220000" : {
-      "Text" : "[1;2A",
-      "Action" : 10
-    },
-    "0xf701-0x280000" : {
-      "Text" : "0x1b 0x1b 0x5b 0x42",
-      "Action" : 11
-    },
-    "0x38-0x40000" : {
-      "Text" : "0x7f",
-      "Action" : 11
-    },
-    "0x33-0x40000" : {
-      "Text" : "0x1b",
-      "Action" : 11
-    },
-    "0xf703-0x220000" : {
-      "Text" : "[1;2C",
-      "Action" : 10
-    },
-    "0xf701-0x240000" : {
-      "Text" : "[1;5B",
-      "Action" : 10
-    },
-    "0xf70d-0x20000" : {
-      "Text" : "[21;2~",
-      "Action" : 10
-    },
-    "0xf702-0x260000" : {
-      "Text" : "[1;6D",
-      "Action" : 10
-    },
-    "0xf729-0x40000" : {
-      "Text" : "[1;5H",
-      "Action" : 10
-    },
-    "0xf706-0x20000" : {
-      "Text" : "[1;2R",
-      "Action" : 10
-    },
-    "0x34-0x40000" : {
-      "Text" : "0x1c",
-      "Action" : 11
-    },
-    "0xf700-0x280000" : {
-      "Text" : "0x1b 0x1b 0x5b 0x41",
-      "Action" : 11
-    },
-    "0x2d-0x40000" : {
-      "Text" : "0x1f",
-      "Action" : 11
-    },
-    "0xf70e-0x20000" : {
-      "Text" : "[23;2~",
-      "Action" : 10
-    },
-    "0xf702-0x220000" : {
-      "Text" : "[1;2D",
-      "Action" : 10
-    },
-    "0xf703-0x280000" : {
-      "Text" : "0x1b 0x1b 0x5b 0x43",
-      "Action" : 11
-    },
-    "0xf700-0x240000" : {
-      "Text" : "[1;5A",
-      "Action" : 10
-    },
-    "0xf707-0x20000" : {
-      "Text" : "[1;2S",
-      "Action" : 10
-    },
-    "0xf70a-0x20000" : {
-      "Text" : "[18;2~",
-      "Action" : 10
-    },
-    "0x35-0x40000" : {
-      "Text" : "0x1d",
-      "Action" : 11
-    },
-    "0xf70f-0x20000" : {
-      "Text" : "[24;2~",
-      "Action" : 10
-    },
-    "0xf703-0x240000" : {
-      "Text" : "[1;5C",
-      "Action" : 10
-    },
-    "0xf701-0x260000" : {
-      "Text" : "[1;6B",
-      "Action" : 10
-    },
-    "0xf702-0x280000" : {
-      "Text" : "0x1b 0x1b 0x5b 0x44",
-      "Action" : 11
-    },
-    "0xf72b-0x20000" : {
-      "Text" : "[1;2F",
-      "Action" : 10
-    },
-    "0x36-0x40000" : {
-      "Text" : "0x1e",
-      "Action" : 11
-    },
-    "0xf708-0x20000" : {
-      "Text" : "[15;2~",
-      "Action" : 10
-    },
-    "0xf701-0x220000" : {
-      "Text" : "[1;2B",
-      "Action" : 10
-    },
-    "0xf70b-0x20000" : {
-      "Text" : "[19;2~",
-      "Action" : 10
-    },
-    "0xf702-0x240000" : {
-      "Text" : "[1;5D",
-      "Action" : 10
-    },
-    "0xf704-0x20000" : {
-      "Text" : "[1;2P",
-      "Action" : 10
-    }
-  },
+  "Keyboard Map" : {},
   "Visual Bell" : true,
   "Cursor Text Color" : {
     "Red Component" : 0,
@@ -341,7 +180,7 @@
   "Smart Cursor Color" : true,
   "BM Growl" : true,
   "Prompt Before Closing 2" : false,
-  "Command" : "",
+  "Command" : "/opt/homebrew/bin/bash --login",
   "Selected Text Color" : {
     "Red Component" : 0.67058825492858887,
     "Color Space" : "sRGB",
@@ -413,7 +252,7 @@
     "Alpha Component" : 1,
     "Green Component" : 0.062745098039215672
   },
-  "Custom Command" : "No",
+  "Custom Command" : "Yes",
   "Background Color (Dark)" : {
     "Red Component" : 0.0806884765625,
     "Color Space" : "sRGB",
@@ -580,7 +419,7 @@
     "Alpha Component" : 1,
     "Green Component" : 0.21960784494876862
   },
-  "Use Non-ASCII Font" : false,
+  "Use Non-ASCII Font" : true,
   "Badge Color (Light)" : {
     "Red Component" : 0.74613857269287109,
     "Color Space" : "sRGB",
@@ -617,7 +456,7 @@
     "Alpha Component" : 1,
     "Green Component" : 0.69803923368453979
   },
-  "Non Ascii Font" : "Monaco 12",
+  "Non Ascii Font" : "IosevkaTermNFM 19",
   "Ansi 6 Color (Dark)" : {
     "Red Component" : 0,
     "Color Space" : "sRGB",
@@ -631,11 +470,6 @@
     "Blue Component" : 0.74901962280273438,
     "Alpha Component" : 0.17647058823529413,
     "Green Component" : 0.69803923368453979
-  },
-  "Semantic History" : {
-    "editor" : "com.github.atom",
-    "text" : "[ -z \\2 ] && \/Users\/rajat\/bin\/idea \\1 || \/Users\/rajat\/bin\/idea --line \\2 \\1",
-    "action" : "command"
   },
   "Custom Directory" : "No",
   "Working Directory" : "\/Users\/rajat",
@@ -675,7 +509,7 @@
     "Alpha Component" : 1,
     "Green Component" : 0.76470589637756348
   },
-  "Normal Font" : "Iosevka-Term-Light 22",
+  "Normal Font" : "OpenMono-Regular 19",
   "Unlimited Scrollback" : true,
   "Ansi 12 Color (Light)" : {
     "Red Component" : 0.65349078178405762,

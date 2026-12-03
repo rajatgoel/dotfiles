@@ -1,2 +1,2 @@
 [misc]
-disable = ["system", "containers", "helm"]
+disable = ["system", "containers", "helm", "tailscale"]
